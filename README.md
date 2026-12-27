@@ -15,6 +15,7 @@ Of the 45 releases that say how the trial's main goal ended, 18 say it was misse
 - [Trial results expected in 2027](https://newscience.ac/expected-trial-results)
 - [How often each company finishes its trials when planned](https://newscience.ac/trial-delays)
 - [Follow your own companies](https://newscience.ac/biotech-watchlist): paste names or tickers and see what each has coming. Free, no account
+- [Researcher Pro](https://newscience.ac/pricing): every list whole as a file, and an email the same day an FDA or trial date moves. Free for 21 days without a card, then $49 a month
 - [CSV](biotech-milestones-2026.csv)
 
 As of December 27, 2026. It holds the companies whose January release we could read, not every company.
